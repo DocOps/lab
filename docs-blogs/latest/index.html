@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Latest from Tech Docs Blogs | DocOps Lab</title>
+  <meta name="description" content="Powering documentation operations with tooling and best practices for modern technical writing and product teams and other document managers.">
+  
+  
+  <!-- Social Graph / Open Graph metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Latest from Tech Docs Blogs">
+  <meta property="og:description" content="Powering documentation operations with tooling and best practices for modern technical writing and product teams and other document managers.">
+  <meta property="og:url" content="https://docopslab.org/docs-blogs/latest/">
+  <meta property="og:site_name" content="DocOps Lab">
+  <meta property="og:logo" content="https://docopslab.org/assets/images/favicons/android-chrome-512x512.png">
+  
+  <meta property="og:image" content="https://docopslab.org/assets/images/favicons/android-chrome-512x512.png">
+  <meta property="og:image:alt" content="DocOps Lab Logo">
+  
+  
+  
+  <!-- Twitter Card metadata -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Latest from Tech Docs Blogs">
+  <meta name="twitter:description" content="Powering documentation operations with tooling and best practices for modern technical writing and product teams and other document managers.">
+  
+  <meta name="twitter:image" content="https://docopslab.org/assets/images/favicons/android-chrome-512x512.png">
+  <meta name="twitter:image:alt" content="DocOps Lab Logo">
+  
+  
+  <!-- Additional metadata -->
+  <meta name="author" content="DocOps Lab">
+  
+  <link rel="canonical" href="https://docopslab.org/docs-blogs/latest/">
+  
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/favicons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicons/favicon-16x16.png">
+  <link rel="manifest" href="/assets/images/favicons/site.webmanifest">
+  <link rel="mask-icon" href="/assets/images/favicon.svg" color="#667eea">
+  <link rel="shortcut icon" href="/favicon.ico">
+  <meta name="msapplication-TileColor" content="#667eea">
+  <meta name="msapplication-config" content="/assets/images/favicons/browserconfig.xml">
+  <meta name="theme-color" content="#667eea">
+  
+  <script>
+    (function() {
+      var savedTheme = null;
+      try { savedTheme = localStorage.getItem('theme'); } catch(e) {}
+      
+      var theme;
+      if (savedTheme) {
+        theme = savedTheme;
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        theme = 'dark';
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+        theme = 'light';
+      } else {
+        theme = 'dark';
+      }
+      
+      if (theme === 'light') {
+        document.write('<style>html,body{background-color:#f7faea!important;color:#1a202c!important;}</style>');
+      } else {
+        document.write('<style>html,body{background-color:#1a202c!important;color:#e2e8f0!important;}</style>');
+      }
+      
+      window.__initialTheme = theme;
+    })();
+  </script>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="/assets/css/main.css">
+  
+  <!-- Highlight.js CSS - Themes (both loaded, toggled via JS) -->
+  <link id="hljs-theme-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css" disabled>
+  <link id="hljs-theme-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/a11y-light.min.css" disabled>
+
+  <!-- Font Awesome for AsciiDoc callouts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  <!-- Conditional MetaBlog Fonts - Only load for metablog pages -->
+  
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>---
+---<script src="https://cdnjs.cloudflare.com/ajax/libs/elasticlunr/0.9.6/elasticlunr.min.js"></script><script id="search-config" type="application/json">
+  {
+    "engine": "elasticlunr",
+    "version": "0.9.6",
+    "options": {"prefix":true,"fuzzy":0.2,"title_boost":3,"bool":"AND","expand":true},
+    "debug": false,
+    "searchJson": "/search.json"
+  }
+  </script>
+
+  <script defer src="/assets/js/search.js"></script>  
+  <!-- Custom Icons Setup -->
+  <script>
+      // Wait for both DOM and Lucide to be ready
+      function initCustomIcons() {
+      if (typeof lucide !== 'undefined') {
+          // Custom icons to add to Lucide
+          const customIcons = {
+        'grid-2x2-radio-button': '<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v17a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1H3\"/><circle cx=\"18\" cy=\"18\" r=\"3.25\"/><circle cx=\"18\" cy=\"18\" r=\"1.25\" fill=\"currentColor\" stroke=\"none\"/></svg>',
+
+        'grid-2x2-pathslash': '<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v17a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1H3\"/><circle cx=\"15.1\" cy=\"20.6\" r=\"1.15\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M16.9 20.8L22 15.6\"/></svg>',
+
+        'grid-2x2-prompt': '<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v17a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1H3\"/><path d=\"m14.5 16.5 3 3-3 3\"/><path d=\"M19.5 22h2.5\"/></svg>',
+
+        'grid-2x2-version': '<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v17a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1H3\"/><path d=\"m14.5 16.5 4 4m0-4-4 4\"/><circle cx=\"20.5\" cy=\"20.5\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/><path d=\"M22 16.5l-1.5 2.5v2.5\"/></svg>',
+
+        // optional alternate for pathslash using a folder-tree motif
+        'grid-2x2-pathtree': '<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.25\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v17a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1H3\"/><path d=\"M15 16v6\"/><path d=\"M15 18h4\"/><path d=\"M19 20h3\"/><circle cx=\"15\" cy=\"16\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"19\" cy=\"18\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"22\" cy=\"20\" r=\"1.1\" fill=\"currentColor\" stroke=\"none\"/></svg>'
+
+
+          };
+
+          // First, replace custom icon elements BEFORE calling lucide.createIcons()
+          for (const [iconName, svgContent] of Object.entries(customIcons)) {
+        const elements = document.querySelectorAll(`[data-lucide="${iconName}"]`);
+        
+        elements.forEach(element => {
+            // Replace the element with our custom SVG
+            const tempDiv = document.createElement('div');
+            tempDiv.innerHTML = svgContent;
+            const svgElement = tempDiv.firstChild;
+            
+            // Copy classes from the original element
+            if (element.className) {
+        svgElement.className = element.className;
+            }
+            
+            // Set attributes to match original Lucide styling
+            svgElement.setAttribute('width', '2.5rem');
+            svgElement.setAttribute('height', '2.5rem');
+            svgElement.style.width = '2.5rem';
+            svgElement.style.height = '2.5rem';
+            svgElement.setAttribute('stroke', 'currentColor');
+            svgElement.setAttribute('stroke-width', '1.5');
+            svgElement.setAttribute('fill', 'none');
+            svgElement.setAttribute('stroke-linecap', 'round');
+            svgElement.setAttribute('stroke-linejoin', 'round');
+            // Force color inline
+            svgElement.style.color = 'var(--primary-color)';
+            svgElement.style.stroke = 'var(--primary-color)';
+            svgElement.setAttribute('stroke', 'var(--primary-color)');
+            
+            // Replace the element
+            element.parentNode.replaceChild(svgElement, element);
+        });
+          }
+          
+          // Now create icons for all remaining Lucide icons (but not our custom ones)
+          lucide.createIcons();
+          return true;
+      }
+      return false;
+      }
+
+      // Try to initialize when DOM is ready
+      document.addEventListener('DOMContentLoaded', function() {
+      if (!initCustomIcons()) {
+          // If Lucide isn't ready yet, wait a bit and try again
+          setTimeout(initCustomIcons, 100);
+      }
+      });
+
+      // Also try when window loads (fallback)
+      window.addEventListener('load', function() {
+      setTimeout(initCustomIcons, 200);
+      });
+  </script>
+  
+  <script>
+    window.themeConfig = {
+      "darkMode": true,
+      "parallax": true,
+      "scrollspy": true
+    };
+
+    (function() {
+      if (!window.themeConfig.darkMode) return;
+      
+      var theme = window.__initialTheme;
+      var html = document.documentElement;
+      
+      if (theme === 'dark') {
+        html.classList.add('dark-mode');
+        html.classList.remove('force-light-mode');
+      } else {
+        html.classList.add('force-light-mode');
+        html.classList.remove('dark-mode');
+      }
+      
+      var hljsLight = document.getElementById('hljs-theme-light');
+      var hljsDark = document.getElementById('hljs-theme-dark');
+      if (hljsLight && hljsDark) {
+        if (theme === 'dark') {
+          hljsDark.disabled = false;
+          hljsLight.disabled = true;
+        } else {
+          hljsDark.disabled = true;
+          hljsLight.disabled = false;
+        }
+      }
+    })();
+  </script>
+  
+  
+
+  
+  
+</head>
+<body class="layout-default  has-sticky-banner">
+  <script>
+    (function() {
+      var theme = window.__initialTheme;
+      if (theme === 'dark') {
+        document.body.classList.add('dark-mode');
+      } else if (theme === 'light') {
+        document.body.classList.add('force-light-mode');
+      }
+    })();
+  </script>
+  
+  <!-- Top Navigation Banner -->
+  <!-- Top Banner with Sticky Navigation -->
+
+
+
+<header class="top-banner sticky-banner hide-on-scroll" 
+        id="top-banner"
+        data-hide-threshold="200"
+        >
+  
+  <div class="banner-container">
+    <div class="banner-content">
+      
+      <!-- Brand Section -->
+      <div class="banner-brand">
+        <a href="/" class="banner-brand-link">
+          <span class="banner-brand-name">DocOps Lab</span>
+        </a>
+      </div>
+      
+      <!-- Navigation Links -->
+      <div class="banner-nav">
+        <!-- Reusable Navigation Component -->
+
+
+<nav class="nav-component nav-banner">
+  
+  
+  <ul class="nav-links">
+    
+    <li>
+      <a href="/projects/" class="nav-link" title="Open source tools and libraries">
+        
+        <i data-lucide="folder-code" class="nav-icon"></i>
+        
+        <span class="nav-text">Projects</span>
+      </a>
+    </li>
+    
+    <li>
+      <a href="/blog/" class="nav-link" title="Latest insights and tutorials">
+        
+        <i data-lucide="rss" class="nav-icon"></i>
+        
+        <span class="nav-text">Blog</span>
+      </a>
+    </li>
+    
+    <li>
+      <a href="/docs/" class="nav-link" title="Documentation and guides">
+        
+        <i data-lucide="book-open" class="nav-icon"></i>
+        
+        <span class="nav-text">Docs</span>
+      </a>
+    </li>
+    
+    <li>
+      <a href="/docs/contributing/" class="nav-link" title="How to get involved">
+        
+        <i data-lucide="heart-handshake" class="nav-icon"></i>
+        
+        <span class="nav-text">Contributing</span>
+      </a>
+    </li>
+    
+    
+    
+    
+    <li>
+      <a href="https://github.com/DocOps" class="nav-link nav-external" 
+         target="_blank"
+         title="Source code and repositories">
+        
+        <i data-lucide="github" class="nav-icon"></i>
+        
+        <span class="nav-text">GitHub</span>
+      </a>
+    </li>
+    
+    <li>
+      <a href="https://www.writethedocs.org/slack/" class="nav-link nav-external" 
+         target="_blank"
+         title="Join our Write the Docs and find the #DocOps channel">
+        
+        <i data-lucide="users" class="nav-icon"></i>
+        
+        <span class="nav-text">Community</span>
+      </a>
+    </li>
+    
+    
+  </ul>
+</nav>
+
+      </div>
+      
+      <!-- Mobile Menu Toggle -->
+      <button class="banner-toggle" id="banner-toggle" aria-label="Toggle navigation menu">
+        <i data-lucide="menu" class="banner-toggle-icon"></i>
+      </button>
+      <div class="search-widget">
+        <label for="search-input" class="sr-only">Search</label>
+        <input id="search-input" type="search" autocomplete="off" placeholder="Search…">
+        <ol id="search-results" aria-live="polite"></ol>
+      </div></div>
+    
+    <!-- Mobile Navigation -->
+    <div class="banner-mobile-nav" id="banner-mobile-nav">
+      <!-- Reusable Navigation Component -->
+
+
+<nav class="nav-component nav-mobile">
+  
+  
+  <ul class="nav-links">
+    
+    <li>
+      <a href="/projects/" class="nav-link" title="Open source tools and libraries">
+        
+        <i data-lucide="folder-code" class="nav-icon"></i>
+        
+        <span class="nav-text">Projects</span>
+      </a>
+    </li>
+    
+    <li>
+      <a href="/blog/" class="nav-link" title="Latest insights and tutorials">
+        
+        <i data-lucide="rss" class="nav-icon"></i>
+        
+        <span class="nav-text">Blog</span>
+      </a>
+    </li>
+    
+    <li>
+      <a href="/docs/" class="nav-link" title="Documentation and guides">
+        
+        <i data-lucide="book-open" class="nav-icon"></i>
+        
+        <span class="nav-text">Docs</span>
+      </a>
+    </li>
+    
+    <li>
+      <a href="/docs/contributing/" class="nav-link" title="How to get involved">
+        
+        <i data-lucide="heart-handshake" class="nav-icon"></i>
+        
+        <span class="nav-text">Contributing</span>
+      </a>
+    </li>
+    
+    
+    
+    
+    <li>
+      <a href="https://github.com/DocOps" class="nav-link nav-external" 
+         target="_blank"
+         title="Source code and repositories">
+        
+        <i data-lucide="github" class="nav-icon"></i>
+        
+        <span class="nav-text">GitHub</span>
+      </a>
+    </li>
+    
+    <li>
+      <a href="https://www.writethedocs.org/slack/" class="nav-link nav-external" 
+         target="_blank"
+         title="Join our Write the Docs and find the #DocOps channel">
+        
+        <i data-lucide="users" class="nav-icon"></i>
+        
+        <span class="nav-text">Community</span>
+      </a>
+    </li>
+    
+    
+  </ul>
+</nav>
+
+    </div>
+    
+  </div>
+</header>
+
+  
+  <div class="container docs-blogs-latest">
+  <header class="page-header">
+    <h1>Latest from Tech Docs Blogs</h1>
+    <p class="tagline">Recent posts from the tech docs community</p>
+    <p class="page-nav">
+      <a href="/docs-blogs/">Browse all blogs</a>
+      &middot;
+      <a href="/feeds/docs-blogs.opml" title="Subscribe via OPML in your feed reader">Download OPML</a>
+      &middot;
+      <a href="/feeds/aggregate.xml" title="Subscribe to the aggregated RSS feed">Aggregated RSS</a>
+    </p>
+  </header><p class="post-count">50 recent posts</p>
+  <ul class="blog-latest-list"><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://clickhelp.com/clickhelp-technical-writing-blog/software-requirements-document-srd-vs-srs-and-how-to-write-one/" rel="noopener" target="_blank">Software Requirements Document (SRD) vs SRS and How to Write One</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">ClickHelp Technical Writing Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-11T12:32:38Z">December 11, 2026</time></p><p class="post-summary">When software development starts without a clear requirements document, the team often discovers problems too late. A client may say they wanted &#8220;search by catalog,&#8221; while the development team understood it as filtering, keyword search, or full-text indexing. By th...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.coffeecup.tech/blog/2026-12-11-designing-an-agent-harness/" rel="noopener" target="_blank">Designing an Agent Harness with Docs-as-Code</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">CoffeeCup.tech</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-11T00:00:00Z">December 11, 2026</time></p><p class="post-summary">How I applied docs-as-code practices in Claude Code to design a reusable video production harness for my articles.</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://clickhelp.com/clickhelp-technical-writing-blog/how-to-create-an-agent-skill-for-technical-writing/" rel="noopener" target="_blank">How to Create an Agent Skill for Technical Writing</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">ClickHelp Technical Writing Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-09T07:46:45Z">December 9, 2026</time></p><p class="post-summary">Ready-made agent skills are a good start, but they encode someone else&#8217;s rules. A review skill built for another company&#8217;s style guide flags things your team accepts and misses things your team cares about. The skill that helps most is usually the one you write you...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.coffeecup.tech/blog/2026-12-09-from-chat-artifact-to-agent-harness/" rel="noopener" target="_blank">From a Chat Artifact to an Agent Harness</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">CoffeeCup.tech</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-09T00:00:00Z">December 9, 2026</time></p><p class="post-summary">How I worked with Claude to turn a motion design prototype into a reusable agent harness for bilingual video production.</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://robertdelwood.medium.com/ai-api-documentation-and-the-api-documentation-writer-581d37eb00a7?source=rss-f921fd898ddb------2" rel="noopener" target="_blank">AI, API Documentation, and the API Documentation Writer</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Robert Delwood</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-07T16:02:26Z">December 7, 2026</time></p><p class="post-summary">The Injured Mason. Francisco Goya, 1787.Do we get a defense against AI-generated documentation?By Robert Delwood, a Lead API Documentation Writer™We’ve all accepted that AI is here to stay, that we have to deal with it, and that it’s going to risk our jobs. The last point is f...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.scriptorium.com/2026/12/year-in-review-replatforming/" rel="noopener" target="_blank">Year in review: replatforming edition</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Scriptorium</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-07T13:06:31Z">December 7, 2026</time></p><p class="post-summary">In this episode, Alan Pringle and Bill Swallow discuss key non-AI business drivers influencing content operations decisions. They highlight company growth and increasing content complexity, aging infrastructure and “burning platforms,”... Read more &#187;
+The post Year in revi...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.cherryleaf.com/2026/12/cherryleaf-training-courses-reaccredited-by-the-istc/" rel="noopener" target="_blank">Cherryleaf training courses reaccredited by the ISTC</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Cherryleaf Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-07T11:42:49Z">December 7, 2026</time></p><p class="post-summary">The Institute of Scientific and Technical Communicators (ISTC) has re-assessed two of our training courses. We&#8217;re pleased to announce the courses have passed their accreditation review. The ISTC is the professional body for Technical Communicators in the United Kingdom. ...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://idratherbewriting.com/blog/everything-going-on-ai-world" rel="noopener" target="_blank">A list of things going on in my AI-related world</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">I'd Rather Be Writing</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-06T08:00:00Z">December 6, 2026</time></p><p class="post-summary">This post provides a quick tour of the AI-related documentation projects moving at once in my world right now. Topics include serving Markdown mirrors at .md, adding llms.txt and 50+ quick reference pages, exploring the Developer Knowledge API, tracking agentic traffic, runnin...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents" rel="noopener" target="_blank">A 2027 roadmap for technical writers: designing docs and products for agents</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">I'd Rather Be Writing</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-06T08:00:00Z">December 6, 2026</time></p><p class="post-summary">A three-phase roadmap for technical writers heading into 2027, adapted from a recent presentation. Phase 1 uses agent skills to compress routine doc maintenance, Phase 2 focuses on designing and testing documentation for coding agents alongside human developers and non-technic...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.scriptorium.com/2026/12/semiconductor-manufacturer-building-ai-ready-content-ops-for-automated-datasheets/" rel="noopener" target="_blank">Semiconductor manufacturer: building AI-ready content ops for automated datasheets</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Scriptorium</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-04T14:44:43Z">December 4, 2026</time></p><p class="post-summary">A global semiconductor manufacturer partnered with Scriptorium to streamline their datasheet creation process. The company eliminated the tedious, manual process based in Microsoft Word and established content operations for multichannel... Read more &#187;
+The post Semiconduc...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://clickhelp.com/clickhelp-technical-writing-blog/announcing-daymoon-can-ai-tools-read-your-docs/" rel="noopener" target="_blank">Announcing Daymoon: can AI tools read your docs?</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">ClickHelp Technical Writing Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-04T12:11:26Z">December 4, 2026</time></p><p class="post-summary">People now ask ChatGPT, Claude or Cursor about a product instead of opening its docs. At some point we wondered: can those tools actually read what we wrote? Turned out it&#8217;s not obvious. A page can look fine in a browser and still come up empty for a tool that doesn&#821...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.cherryleaf.com/2026/12/ai-can-write-clearly-and-still-give-the-wrong-answer/" rel="noopener" target="_blank">AI can write clearly and still give the wrong answer</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Cherryleaf Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-04T08:04:03Z">December 4, 2026</time></p><p class="post-summary">Imagine you ask an AI assistant how to restore a deleted project. It gives you three short steps, starting with: “Open Settings, select Deleted projects, and choose Restore.” The instructions are grammatically correct.They are easy to follow and they are fluent (they are writt...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.scriptorium.com/2026/12/transportation-technology-automating-multichannel-publishing-and-global-rebranding/" rel="noopener" target="_blank">Transportation technology: automating multichannel publishing and global rebranding</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Scriptorium</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-03T20:37:22Z">December 3, 2026</time></p><p class="post-summary">Our client, a global transportation technology manufacturer, unified its fragmented documentation and product catalog workflows into a single DITA XML architecture powered by Heretto, a DITA-based component content management system... Read more &#187;
+The post Transportation ...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.writethedocs.org/blog/newsletter-december-2026/" rel="noopener" target="_blank">Write the Docs Newsletter – December 2026</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Write the Docs Newsletter</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-03T00:00:00Z">December 3, 2026</time></p><p class="post-summary">Greetings, documentarians. Aaron back with the rest of the newsletter team to bring you insights from the Write the Docs community. I hope you are all wrapping up your projects for the year to great success and finding time to spend with people you care about.</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.youtube.com/watch?v=whV0FyBvx50" rel="noopener" target="_blank">Why I Answer Recruiters Within the Hour | Lynne Thompson</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Technical Writing Uncensored</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-02T15:17:23Z">December 2, 2026</time></p><p class="post-summary">📋 Free Evidence Gap worksheet: https://links.dianapayton.com/evidence-gap-worksheet
+
+Work with me
+Not sure if coaching makes sense for you? Book a call. Let's see if we fit: https://calendly.com/dfhauer/30min
+
+Connect with me on LinkedIn: linkedin.com/in/dianapayton
+
+"Nine wom...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://clickhelp.com/clickhelp-technical-writing-blog/ai-skills-for-documentation-review-release-notes-and-update-planning/" rel="noopener" target="_blank">AI Skills for Documentation Review, Release Notes, and Update Planning</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">ClickHelp Technical Writing Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-12-02T08:18:51Z">December 2, 2026</time></p><p class="post-summary">An AI agent with a good prompt can review a page or draft release notes once. The trouble starts the second time: the prompt is somewhere in an old chat, a colleague writes a different one, and the results stop matching. Agent skills fix that. A skill is a folder with a SKILL....</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://newsletter.bphogan.com/archive/issue-59-revisiting-urgency-and-importance/" rel="noopener" target="_blank">Issue 59 - Revisiting Urgency and Importance</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Code, Content, and Career Newsletter</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-30T23:25:13Z">November 30, 2026</time></p><p class="post-summary">In this issue, you'll revisit how to use the Eisenhower Matrix to get organized by examining how to identify urgency and importance, since confusion with those concepts often causes people to have a bad experience with this method.
+Urgency, Importance, and the Eisenhower Matri...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.scriptorium.com/2026/11/ai-disclosure-models/" rel="noopener" target="_blank">AI disclosure models</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Scriptorium</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-30T13:54:41Z">November 30, 2026</time></p><p class="post-summary">In the course of writing The Uninvited Author, we realized that we needed an AI disclosure. After all, if you&#8217;re going to write a book about responsible use of AI,... Read more &#187;
+The post AI disclosure models appeared first on Scriptorium.
+</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://gerireid.com/blog/do-readability-scores-measure-readability" rel="noopener" target="_blank">Do readability scores actually measure readability?</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Geri Reid</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-29T00:00:00Z">November 29, 2026</time></p><p class="post-summary">We say we write for an 11 year old, but can a score prove it?</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://passo.uno/letter-to-a-junior-tech-writer/" rel="noopener" target="_blank">Letter to a junior technical writer</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Passo Uno</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-27T11:00:00Z">November 27, 2026</time></p><p class="post-summary">Dear Junior,
+I’ve heard you’re considering whether to pursue a tech writing career. You hold a degree or two, perhaps even a master’s in tech comms, but the sudden and violent explosion of AI in tech has left you peering into a smoking crater and wondering whether it’s going t...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://robertdelwood.medium.com/float-vs-decimal-differences-api-documentation-writers-should-know-043955710ea3?source=rss-f921fd898ddb------2" rel="noopener" target="_blank">Float vs. Decimal: Differences API Documentation Writers Should Know</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Robert Delwood</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-26T15:19:34Z">November 26, 2026</time></p><p class="post-summary">Portrait of an unknown man. Albrect Durer, 1405Data types in OpenAPI matter and we need to know why they matter.By Robert Delwood, a Lead API Documentation Writer™You don’t need to be a programmer to write API documentation. However, I advocate the more you know about programm...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://clickhelp.com/clickhelp-technical-writing-blog/turning-a-jira-task-into-documentation-with-ai-the-steps-nobody-mentions/" rel="noopener" target="_blank">Turning a Jira Task into Documentation with AI: The Steps Nobody Mentions</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">ClickHelp Technical Writing Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-26T10:19:45Z">November 26, 2026</time></p><p class="post-summary">Every feature your team ships starts as a Jira task, and almost every one needs documentation: a new settings page, a changed workflow, a release note. With AI tools everywhere, getting from a Jira task to documentation sounds simple: assign the task, get the docs. In practice...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.cherryleaf.com/2026/11/podcast-168-how-we-use-ai-to-make-e-learning-videos-and-exercises/" rel="noopener" target="_blank">Podcast 168. How we use AI to make e-learning videos and exercises</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Cherryleaf Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-25T16:22:39Z">November 25, 2026</time></p><p class="post-summary">When we updated our e-learning courses, we changed how we make presenter-led videos and how we build exercises. In this episode of the Cherryleaf Podcast, we walk through the new workflow, from cleaning up a recording in Camtasia to using Claude Code or Codex to plan and add v...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://clickhelp.com/clickhelp-technical-writing-blog/when-ai-creates-more-content-debt-how-to-decide-what-should-and-shouldnt-be-generated/" rel="noopener" target="_blank">When AI Creates More Content Debt: How to Decide What Should and Shouldn’t Be Generated</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">ClickHelp Technical Writing Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-25T10:05:07Z">November 25, 2026</time></p><p class="post-summary">With AI, creating a new documentation page is often faster than finding and updating an existing one. That convenience is exactly how AI-generated documentation starts to sprawl: duplicate topics, near-identical pages for different audiences, outdated facts copied into new art...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.scriptorium.com/2026/11/get-25-off-learningdita-courses-and-the-uninvited-author/" rel="noopener" target="_blank">Get 25% off LearningDITA courses and The Uninvited Author</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Scriptorium</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-23T13:10:40Z">November 23, 2026</time></p><p class="post-summary">Through November 30, get 25 percent off everything in our store, including LearningDITA courses and the new book The Uninvited Author. No coupon code required! Put DITA courses, The Uninvited... Read more &#187;
+The post Get 25% off LearningDITA courses and The Uninvited Autho...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://robertdelwood.medium.com/things-i-do-as-an-api-documentation-writer-that-a-technical-writer-would-not-2fc92c446a0b?source=rss-f921fd898ddb------2" rel="noopener" target="_blank">Things I Do as an API Documentation Writer That a Technical Writer Would Not</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Robert Delwood</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-22T20:52:20Z">November 22, 2026</time></p><p class="post-summary">Mars and Venus, Sandro Botticelli. 1485We have to adjust our writing style for our audience’s reading style.By Robert Delwood, a Lead API Documentation Writer™I’m a stickler for proper English. But you’re not going to get that impression now. I advocate breaking grammar rules ...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://idratherbewriting.com/blog/agent-directed-notes-in-doc-pages" rel="noopener" target="_blank">Should you put agent-directed notes in your docs?</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">I'd Rather Be Writing</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-22T08:00:00Z">November 22, 2026</time></p><p class="post-summary">Some doc sites now include notes aimed directly at coding agents, like Stripe's CLI and API directives. Based on recent research and agent testing, most of these notes are unnecessary, risk triggering prompt-injection filters, or get lost in fetch summaries. The exceptions wor...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://thisisimportant.net/posts/headless-docs/" rel="noopener" target="_blank">Why documentation won't go fully headless</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">This is important</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-21T12:17:17Z">November 21, 2026</time></p><p class="post-summary">I was at an event for Write the Docs a few weeks ago and someone asked me if I thought we would see fully headless documentation at some point.
+I instinctively and reactively said &ldquo;no&rdquo; immediately, but I&rsquo;ve been thinking about that question and my answer sinc...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://clickhelp.com/clickhelp-technical-writing-blog/how-to-create-documentation-with-ai/" rel="noopener" target="_blank">How to Create Documentation with AI</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">ClickHelp Technical Writing Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-20T13:36:13Z">November 20, 2026</time></p><p class="post-summary">To create documentation with AI, start from source material you trust, give the model a prompt that names the reader and the task, and have a person verify the draft before it goes live. The tool matters less than what you feed it and who checks the result. This guide covers s...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://idratherbewriting.com/blog/quick-reference-agent-intelligence" rel="noopener" target="_blank">Rediscovering the quick reference for a new audience: agents</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">I'd Rather Be Writing</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-20T08:00:00Z">November 20, 2026</time></p><p class="post-summary">I recently added quick reference pages to our API docs. Each page gives a stripped-down summary of an API: key product details, when to use it and when not to, setup details, common mistakes, and a list of capabilities that link to the guides. The pages are generated from the ...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://clickhelp.com/clickhelp-technical-writing-blog/how-to-create-a-training-manual/" rel="noopener" target="_blank">How to Create a Training Manual? (or Training Guide)</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">ClickHelp Technical Writing Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-19T09:42:00Z">November 19, 2026</time></p><p class="post-summary">The development of a training manual is indispensable for any organization aiming to streamline its training procedures and maintain consistency in knowledge dissemination. Whether for onboarding employees or introducing new processes, a well-structured training manual can be ...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.cherryleaf.com/2026/11/uk-technical-writer-author-jobs-indicator-november-2026/" rel="noopener" target="_blank">Cherryleaf’s UK Technical Writer and Technical Author jobs trends – November 2026</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Cherryleaf Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-19T09:14:39Z">November 19, 2026</time></p><p class="post-summary">November&#8217;s survey of UK Technical Writer and Technical Author vacancies presents a mixed picture. Reed has recorded a substantial increase in search results, while the longer-term contract recruitment indicator has declined. Our latest monthly survey looks at the number ...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://clickhelp.com/clickhelp-technical-writing-blog/10-best-ai-documentation-generators-for-software-teams/" rel="noopener" target="_blank">10 Best AI Documentation Generators for Software Teams</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">ClickHelp Technical Writing Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-18T08:42:51Z">November 18, 2026</time></p><p class="post-summary">Which AI documentation generator to choose depends on the document you need. For release notes, use a Jira app that reads your release version. For step-by-step user guides, record the process with Scribe or Guidde. For API references, generate from code or an OpenAPI spec wit...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.cherryleaf.com/2026/11/ai-software-development-technical-writing/" rel="noopener" target="_blank">Software development is changing around us, and it’s changing your career</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Cherryleaf Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-17T10:10:23Z">November 17, 2026</time></p><p class="post-summary">GitHub Copilot can today explore a repository, plan a change, edit code on a branch and open a pull request. This is one sign of how software development is changing. A coding agent can now take on several steps between someone describing a problem and a developer reviewing a ...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.scriptorium.com/2026/11/never-give-up-never-surrender/" rel="noopener" target="_blank">Never give up (control)! Never (cognitive) surrender!</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Scriptorium</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-16T13:31:47Z">November 16, 2026</time></p><p class="post-summary">In this episode of The Uninvited Author podcast series, authors Sarah O&#8217;Keefe and Carlos Evia discuss their use of AI in creating the book. Key insights are that AI was never... Read more &#187;
+The post Never give up (control)! Never (cognitive) surrender! appeared firs...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://about.readthedocs.com/blog/2026/11/direct-upload/" rel="noopener" target="_blank">Build your documentation anywhere, host it on Read the Docs</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Read the Docs (Company Blog)</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-16T08:00:00Z">November 16, 2026</time></p><p class="post-summary">Traditionally, hosting your documentation on Read the Docs meant building it on Read the Docs.
+Our build process covers most …</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://idratherbewriting.com/blog/path-to-reinventing-tech-comm-career" rel="noopener" target="_blank">A three-phase path to reinventing the tech comm career</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">I'd Rather Be Writing</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-15T08:00:00Z">November 15, 2026</time></p><p class="post-summary">As agent skills, tools, and frontier models have matured this year, I've been able to compress five days of routine documentation work into one. However, simply doing the traditional tech writer job faster leads to an isolated dead end of covering more and more teams alone. In...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://idratherbewriting.com/blog/ai-book-club-co-existence-mollick" rel="noopener" target="_blank">AI Book Club recording of Co-Existence by Ethan Mollick</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">I'd Rather Be Writing</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-15T08:00:00Z">November 15, 2026</time></p><p class="post-summary">This is a recording of our AI Book Club discussion of Co-Existence: The Next Phase of AI by Ethan Mollick, held November 15, 2026. Most of the group rated the book around three to four stars, noting that broad AI books age quickly even when individual concepts stick. We discus...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://clickhelp.com/clickhelp-technical-writing-blog/who-is-responsible-when-ai-gets-documentation-wrong-a-governance-model-for-ai-assisted-docs/" rel="noopener" target="_blank">Who Is Responsible When AI Gets Documentation Wrong? A Governance Model for AI-Assisted Docs</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">ClickHelp Technical Writing Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-11T10:31:16Z">November 11, 2026</time></p><p class="post-summary">AI already drafts, rewrites, and updates documentation. Sometimes, it even answers readers directly on a company’s behalf. The question “Who is responsible when AI gets it wrong?” is no longer theoretical. This article offers a practical AI documentation governance model: clea...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://cybertext.wordpress.com/2026/11/11/chatgpt-using-it-to-quickly-create-a-word-document/" rel="noopener" target="_blank">ChatGPT: Using ChatGPT to quickly create a Word document</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">CyberText Newsletter</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-11T07:22:14Z">November 11, 2026</time></p><p class="post-summary">I have some paper diaries that span some 20 years and that I want to be searchable. I need to put them into Word and the PDF them. Scanning them isn&#8217;t an option as all the entries are handwritten and some entries may be abbreviations. Under each year heading, I want to h...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.cherryleaf.com/2026/11/how-cves-affect-documentation-production-from-static-sites-to-pdfs/" rel="noopener" target="_blank">How CVEs affect documentation production, from static sites to PDFs</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Cherryleaf Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-11T06:47:12Z">November 11, 2026</time></p><p class="post-summary">Cybersecurity breaches have been in the news recently, and with them a term that might be unfamiliar to you: CVE. CVE stands for Common Vulnerabilities and Exposures. It is a publicly available, standardised list of known information-security vulnerabilities and software flaws...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.scriptorium.com/2026/11/the-barbarians-are-at-the-gate/" rel="noopener" target="_blank">The barbarians are at the gate</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Scriptorium</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-09T20:06:08Z">November 9, 2026</time></p><p class="post-summary">At Lavacon, I had 18 minutes to talk about AI. Here are the three main takeaways: Synthetic content is an extinction event for gatekeepers. Ethical AI means thinking about your... Read more &#187;
+The post The barbarians are at the gate appeared first on Scriptorium.
+</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://idratherbewriting.com/blog/updates-to-previous-posts-nov-2026" rel="noopener" target="_blank">Updates to my coffee, car-buying, and zero-drop shoe posts, plus my Jekyll documentation theme</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">I'd Rather Be Writing</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-08T08:00:00Z">November 8, 2026</time></p><p class="post-summary">I don't often update previous posts, but I recently updated four things I really wanted to revisit. I went back to drinking coffee, returned the Honda Civic mentioned in my car-buying post, stopped recommending zero-drop shoes for calf strains, and released a new version of my...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://idratherbewriting.com/blog/docs-at-scale-with-andrew-etter" rel="noopener" target="_blank">Documentation at Scale with Andrew Etter: Ten years after Modern Technical Writing</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">I'd Rather Be Writing</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-08T08:00:00Z">November 8, 2026</time></p><p class="post-summary">In this podcast, I chat with Andrew Etter about his new book, Documentation at Scale: Best-in-class content for the AI era, the follow-up to his 2016 book Modern Technical Writing. We discuss why Markdown's simplicity still matters and what its variants have lost, why the case...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://idratherbewriting.com/blog/agent-readability-deprecated-content-page-notes" rel="noopener" target="_blank">Agent readability: Carrying over top-level page notes into independent chunks</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">I'd Rather Be Writing</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-08T08:00:00Z">November 8, 2026</time></p><p class="post-summary">Of all my articles on agent readability, none has attracted as much attention as Chunking your content for agent readability, probably because chunking raises so many hard problems for tech comm. One problem I haven't explored yet is how to carry top-level page notes, such as ...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.scriptorium.com/2026/11/streamlining-regulated-global-content/" rel="noopener" target="_blank">Streamlining regulated global content: how Insulet modernized publishing with DITA</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Scriptorium</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-02T13:28:02Z">November 2, 2026</time></p><p class="post-summary">This post is a summary of a presentation delivered at LavaCon by Bill Swallow and Melissa Lesh. Leah Catania also contributed heavily to the presentation. Insulet, a leader in insulin... Read more &#187;
+The post Streamlining regulated global content: how Insulet modernized pu...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://idratherbewriting.com/blog/improvement-feedback-loop-docs" rel="noopener" target="_blank">Achieving a feedback improvement loop with documentation by simulating user queries</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">I'd Rather Be Writing</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-11-01T07:00:00Z">November 1, 2026</time></p><p class="post-summary">A couple of weeks ago, I wrote about a documentation strategy I'm pursuing: mining chat logs from AI app builders to find doc problems and fix them in a continuous loop. In this post, I'll go deeper into the obstacles I faced when I looked at the logs, and describe a workaroun...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://newsletter.bphogan.com/archive/issue-58-command-line-tools-for-documentation/" rel="noopener" target="_blank">Issue 58 - Command Line Tools for Documentation Writers</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Code, Content, and Career Newsletter</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-10-31T20:09:20Z">October 31, 2026</time></p><p class="post-summary">If you work with a Docs-as-code workflow, you're working with automated tools and a publishing pipeline that transforms your text into other formats. It's helpful to understand how some of the tooling works, because that can help you build better scripts. In this issue, you'll...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://www.cherryleaf.com/2026/10/documentation-ai-interface/" rel="noopener" target="_blank">What happens to documentation when AI becomes the application interface?</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Cherryleaf Blog</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-10-30T08:18:10Z">October 30, 2026</time></p><p class="post-summary">There was a post on LinkedIn this week suggesting that users will be able to create their own interfaces using Claude and ChatGPT. They argued software companies should therefore focus on providing an interface that AI systems can use to access their software. One way to do th...</p></article>
+    </li><li class="blog-latest-item">
+      <article>
+        <h2 class="post-title">
+          <a href="https://passo.uno/tech-writing-portfolio-howto/" rel="noopener" target="_blank">Rethinking the tech writing portfolio in the AI age</a>
+        </h2>
+        <p class="post-meta">
+          <span class="source-icon"><i data-lucide="rss"></i></span>
+          <a class="blog-name" href="#" rel="noopener" target="_blank">Passo Uno</a><span class="meta-sep">&middot;</span>
+          <time class="post-date" datetime="2026-10-29T13:00:00Z">October 29, 2026</time></p><p class="post-summary">A friend asked me the other day to help them overhaul their portfolio. I’m wary of traditional career advice like “Yeah, of course you need samples”, because it feels cliché and useless. So I sat down and thought about what I would put in a portfolio today. I already know that...</p></article>
+    </li></ul></div>
+
+  
+  <!-- JavaScript -->
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/micro-profiles.js"></script>
+  
+  
+  
+  <!-- Highlight.js JavaScript -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <!-- Language-specific modules -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/asciidoc.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/twig.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/shell.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/languages/python.min.js"></script>
+  
+  <!-- Initialize Highlight.js -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+    // Configure highlight.js
+      hljs.configure({
+        languages: ['asciidoc', 'twig', 'shell', 'python']
+      });
+    
+      // Process code blocks but preserve callouts during syntax highlighting
+      document.querySelectorAll('pre code:not(.literalblock code), .listingblock pre code').forEach(function(block) {
+          // Check if this block contains callouts
+          const callouts = block.querySelectorAll('.conum');
+          if (callouts.length > 0) {
+            // Extract callouts before highlighting
+            const calloutsData = [];
+            callouts.forEach(function(callout, index) {
+              const nextElement = callout.nextElementSibling;
+              const fallbackText = nextElement && nextElement.tagName === 'B' ? nextElement : null;
+              
+              // Create a placeholder for the callout
+              const placeholder = document.createTextNode(`__CALLOUT_${index}__`);
+              
+              // Store callout data
+              calloutsData.push({
+                element: callout.cloneNode(true),
+                fallback: fallbackText ? fallbackText.cloneNode(true) : null,
+                placeholder: placeholder
+              });
+              
+              // Replace callout with placeholder
+              callout.parentNode.replaceChild(placeholder, callout);
+              
+              // Remove fallback text if present
+              if (fallbackText) {
+                fallbackText.remove();
+              }
+            });
+            
+            // Run syntax highlighting
+            hljs.highlightElement(block);
+
+            // Mark container so CSS can avoid overriding HLJS backgrounds
+            const pre = block.closest('pre');
+            if (pre) {
+              pre.classList.add('hljs-container');
+            }
+            
+            // Restore callouts after highlighting
+            calloutsData.forEach(function(calloutData, index) {
+              const walker = document.createTreeWalker(
+                block,
+                NodeFilter.SHOW_TEXT,
+                null,
+                false
+              );
+              
+              let textNode;
+              while (textNode = walker.nextNode()) {
+                if (textNode.textContent.includes(`__CALLOUT_${index}__`)) {
+                  const parts = textNode.textContent.split(`__CALLOUT_${index}__`);
+                  
+                  // Create text node for part before callout
+                  if (parts[0]) {
+                    const beforeText = document.createTextNode(parts[0]);
+                    textNode.parentNode.insertBefore(beforeText, textNode);
+                  }
+                  
+                  // Insert the callout
+                  textNode.parentNode.insertBefore(calloutData.element, textNode);
+                  
+                  // Create text node for part after callout if there is one
+                  if (parts[1]) {
+                    textNode.textContent = parts[1];
+                  } else {
+                    textNode.remove();
+                  }
+                  break;
+                }
+              }
+            });
+          } else {
+            // No callouts, just highlight normally
+            hljs.highlightElement(block);
+            const pre = block.closest('pre');
+            if (pre) {
+              pre.classList.add('hljs-container');
+            }
+          }
+      });
+    
+    });
+  </script>
+  
+</body>
+</html>
